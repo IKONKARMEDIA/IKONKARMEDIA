@@ -1,243 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IKONKAR MEDIA</title>
+<title>IKONKAR MEDIA | Official Website</title>
 
 <style>
-:root {
-    --gold: #e8bd62;
-    --dark: #0c1017;
-    --panel: #191f2a;
-    --muted: #aeb6c4;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: var(--dark);
-    color: white;
-    font-family: Arial, sans-serif;
-}
-
-header {
-    background: #101722;
-    padding: 18px 5%;
-    border-bottom: 1px solid #303949;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.nav {
-    max-width: 1200px;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.logo {
-    color: var(--gold);
-    font-size: 23px;
-    font-weight: bold;
-    letter-spacing: 2px;
-}
-
-.logo small {
-    display: block;
-    color: white;
-    font-size: 10px;
-    letter-spacing: 3px;
-    margin-top: 5px;
-}
-
-nav {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: var(--gold);
-}
-
-.hero {
-    padding: 85px 20px;
-    text-align: center;
-    background: radial-gradient(ellipse, #34301f, #141b25, #0c1017);
-}
-
-.hero h1 {
-    font-size: clamp(35px, 6vw, 65px);
-    margin: 15px 0;
-}
-
-.hero p {
-    color: #c2c7d0;
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.8;
-}
-
-.gold {
-    color: var(--gold);
-}
-
-.btn {
-    display: inline-block;
-    background: var(--gold);
-    color: #171717;
-    text-decoration: none;
-    padding: 13px 22px;
-    border: none;
-    border-radius: 5px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-top: 20px;
-}
-
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 45px 20px;
-}
-
-h2 {
-    font-size: 28px;
-}
-
-.subtitle {
-    color: var(--muted);
-}
-
-.live-grid {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 20px;
-}
-
-.panel {
-    background: var(--panel);
-    border: 1px solid #303949;
-    padding: 18px;
-    border-radius: 10px;
-}
-
-.live-label {
-    color: #ff6969;
-    font-weight: bold;
-    margin-bottom: 15px;
-}
-
-.player {
-    display: flex;
-    justify-content: center;
-    background: black;
-    overflow: hidden;
-    border-radius: 7px;
-}
-
-.player iframe {
-    flex: 0 0 640px;
-    max-width: none;
-}
-
-.programme {
-    padding: 14px 0;
-    border-bottom: 1px solid #303949;
-}
-
-.programme span {
-    display: block;
-    color: var(--muted);
-    font-size: 13px;
-    margin-top: 5px;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.card {
-    background: var(--panel);
-    border: 1px solid #303949;
-    border-radius: 10px;
-    padding: 25px;
-}
-
-.card h3 {
-    color: var(--gold);
-}
-
-.card p {
-    color: var(--muted);
-    line-height: 1.7;
-}
-
-.announcement {
-    padding: 20px;
-    background: var(--panel);
-    border-left: 4px solid var(--gold);
-    border-radius: 5px;
-    line-height: 1.7;
-}
-
-.admin {
-    background: #111925;
-}
-
-input, textarea {
-    width: 100%;
-    padding: 12px;
-    margin-top: 10px;
-    background: #0c1017;
-    border: 1px solid #303949;
-    border-radius: 5px;
-    color: white;
-    font-size: 15px;
-}
-
-textarea {
-    min-height: 100px;
-}
-
-footer {
-    text-align: center;
-    padding: 35px 15px;
-    border-top: 1px solid #303949;
-    color: var(--muted);
-    line-height: 1.8;
-}
-
-@media(max-width: 750px) {
-    .live-grid,
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .nav {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    nav {
-        gap: 13px;
-    }
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#101116;color:#fff;font-family:Arial,sans-serif}
+header{background:#151922;padding:18px 5%;border-bottom:1px solid #343943}
+.nav{max-width:1250px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:bold;color:#e8bd62;letter-spacing:2px}
+.logo small{display:block;color:white;font-size:10px;letter-spacing:3px;margin-top:5px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#e8bd62}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(120deg,#171c27,#282419,#11151e)}
+.hero .tag{color:#e8bd62;letter-spacing:4px}
+.hero h1{font-size:clamp(38px,7vw,68px);margin:20px 0}
+.hero p{max-width:750px;margin:auto;color:#d0d0d0;line-height:1.8}
+.btn{display:inline-block;background:#e8bd62;color:#171717;padding:13px 25px;text-decoration:none;font-weight:bold;border-radius:4px;margin-top:25px}
+.container{max-width:1250px;margin:auto;padding:45px 20px}
+.heading{font-size:28px;margin-bottom:10px}
+.subheading{color:#aaa;margin-bottom:25px;line-height:1.6}
+.live-grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}
+.panel{background:#1b202b;border:1px solid #343943;border-radius:9px;padding:16px}
+.live-label{color:#ff6262;font-weight:bold;margin-bottom:15px}
+.player{display:flex;justify-content:center;overflow:hidden;background:#000;border-radius:6px}
+.player iframe{flex:0 0 640px;max-width:none}
+.side-title{color:#e8bd62;margin-bottom:15px}
+.item{padding:14px 0;border-bottom:1px solid #343943}
+.item:last-child{border:0}
+.item span{display:block;color:#aaa;font-size:13px;margin-top:5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#1b202b;border:1px solid #343943;border-radius:9px;overflow:hidden}
+.card-content{padding:20px}
+.card h3{color:#e8bd62;margin-bottom:10px}
+.card p{color:#bbb;line-height:1.7;font-size:14px}
+.icon{font-size:32px;margin-bottom:12px}
+.banner{padding:30px;background:linear-gradient(100deg,#292419,#1b202b);border-left:4px solid #e8bd62;border-radius:5px;line-height:1.8}
+footer{background:#090c12;text-align:center;padding:35px 15px;color:#aaa;line-height:1.8;border-top:1px solid #343943}
+footer strong{color:#e8bd62}
+@media(max-width:800px){
+.live-grid,.grid{grid-template-columns:1fr}
+.nav{flex-direction:column;align-items:flex-start}
+nav{gap:13px}
+.container{padding:32px 15px}
 }
 </style>
 </head>
@@ -246,208 +55,176 @@ footer {
 
 <header>
 <div class="nav">
-    <div class="logo">
-        IKONKAR MEDIA
-        <small>GURBANI • KIRTAN • SIKHISM</small>
-    </div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#live">Live</a>
-        <a href="#programmes">Programmes</a>
-        <a href="#sikhism">Sikhism</a>
-        <a href="#admin">Admin</a>
-    </nav>
+<div class="logo">
+IKONKAR MEDIA
+<small>GURBANI • KIRTAN • SIKHISM</small>
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#live">Live TV</a>
+<a href="#programmes">Programmes</a>
+<a href="#kirtan">Gurbani Kirtan</a>
+<a href="#sikhism">Sikhism</a>
+<a href="#about">About Us</a>
+</nav>
 </div>
 </header>
 
 <section class="hero" id="home">
-    <div class="gold">ੴ WAHEGURU JI</div>
-    <h1>IKONKAR MEDIA</h1>
-    <p>
-        Experience the peace of Gurbani Kirtan, Katha,
-        Simran and Sikh spiritual programmes.
-        Stay connected with Sangat everywhere.
-    </p>
-    <a href="#live" class="btn">WATCH LIVE</a>
+<div class="tag">ੴ WAHEGURU JI</div>
+<h1>IKONKAR MEDIA</h1>
+<p>
+Welcome to IKONKAR MEDIA, your destination for Gurbani Kirtan,
+Shabad, Gurbani Vichaar, Katha, Sikh history and spiritual programmes.
+Stay connected with the Guru's teachings and the worldwide Sangat.
+</p>
+<a href="#live" class="btn">WATCH LIVE TV</a>
 </section>
 
 <section class="container" id="live">
-    <h2>🔴 Live Gurbani</h2>
-    <p class="subtitle">Join the Sangat and listen to Gurbani.</p>
+<h2 class="heading">🔴 IKONKAR MEDIA LIVE</h2>
+<p class="subheading">Live Gurbani Kirtan and spiritual programmes.</p>
 
-    <div class="live-grid">
+<div class="live-grid">
+<div class="panel">
+<div class="live-label">● LIVE BROADCAST</div>
+<div class="player">
+<iframe src="https://watch.livepush.io/live/embANwFSkccD0VlT" width="640" height="360" allowFullScreen="1" frameBorder="0"></iframe>
+</div>
+</div>
 
-        <div class="panel">
-            <div class="live-label">● LIVE STREAM</div>
-
-            <div class="player">
-                <iframe
-                    src="https://watch.livepush.io/live/embANwFSkccD0VlT"
-                    width="640"
-                    height="360"
-                    allowFullScreen="1"
-                    frameBorder="0">
-                </iframe>
-            </div>
-
-            <p class="subtitle">
-                If the stream is not live, please check again later.
-            </p>
-        </div>
-
-        <div class="panel">
-            <h3 class="gold">Today's Programme</h3>
-
-            <div class="programme">
-                <strong>Gurbani Kirtan</strong>
-                <span>Live devotional music</span>
-            </div>
-
-            <div class="programme">
-                <strong>Gurbani Vichaar & Katha</strong>
-                <span>Spiritual teachings</span>
-            </div>
-
-            <div class="programme">
-                <strong>Waheguru Simran</strong>
-                <span>Naam Simran and meditation</span>
-            </div>
-        </div>
-
-    </div>
+<div class="panel">
+<h3 class="side-title">Our Programmes</h3>
+<div class="item">
+<strong>Gurbani Kirtan</strong>
+<span>Shabad Kirtan and devotional music</span>
+</div>
+<div class="item">
+<strong>Gurbani Katha</strong>
+<span>Gurbani explanations and spiritual knowledge</span>
+</div>
+<div class="item">
+<strong>Waheguru Simran</strong>
+<span>Naam Simran and meditation</span>
+</div>
+<div class="item">
+<strong>Special Gurpurab Coverage</strong>
+<span>Live religious events and celebrations</span>
+</div>
+</div>
+</div>
 </section>
 
 <section class="container" id="programmes">
-    <h2>Programmes & Updates</h2>
-    <p class="subtitle">Stay connected with upcoming religious programmes.</p>
+<h2 class="heading">Religious Programmes & Events</h2>
+<p class="subheading">Celebrating Sikh traditions, Gurpurabs and historic occasions.</p>
 
-    <div class="announcement" id="announcement">
-        ਧੰਨ ਧੰਨ ਸ੍ਰੀ ਗੁਰੂ ਸਾਹਿਬਾਨ ਜੀ।
-        IKONKAR MEDIA ਵੱਲੋਂ ਸੰਗਤਾਂ ਦਾ ਜੀ ਆਇਆਂ ਨੂੰ।
-        Welcome to IKONKAR MEDIA.
-    </div>
+<div class="grid">
+<div class="card">
+<div class="card-content">
+<div class="icon">🙏</div>
+<h3>Gurpurab Samagam</h3>
+<p>Special Gurbani Kirtan, Katha and live coverage of Gurpurab celebrations.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">🪯</div>
+<h3>Sikh Shaheedi Diwas</h3>
+<p>Remembering the sacrifices and inspiring history of the Sikh Gurus and Sahibzaade.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">📖</div>
+<h3>Gurbani Vichaar</h3>
+<p>Spiritual discussions and explanations of the teachings of Sri Guru Granth Sahib Ji.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="container" id="kirtan">
+<h2 class="heading">Gurbani Kirtan & Simran</h2>
+<p class="subheading">Listen, remember and connect with Waheguru.</p>
+
+<div class="grid">
+<div class="card">
+<div class="card-content">
+<div class="icon">🎵</div>
+<h3>Shabad Kirtan</h3>
+<p>Beautiful devotional Shabad Kirtan from renowned Ragi Jathas.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">🙏</div>
+<h3>Naam Simran</h3>
+<p>Experience peace through Waheguru Simran and meditation.</p>
+</div>
+</div>
+
+<div class="card">
+<div class="card-content">
+<div class="icon">🎙️</div>
+<h3>Katha Vichaar</h3>
+<p>Listen to Sikh religious teachings and Gurbani explanations.</p>
+</div>
+</div>
+</div>
 </section>
 
 <section class="container" id="sikhism">
-    <h2>Explore Sikhism</h2>
+<h2 class="heading">Explore Sikhism</h2>
+<p class="subheading">Learn about Sikh history, Gurus and spiritual heritage.</p>
 
-    <div class="cards">
+<div class="grid">
+<div class="card">
+<div class="card-content">
+<h3>Sikh Gurus</h3>
+<p>Learn about the lives and teachings of the Ten Sikh Gurus.</p>
+</div>
+</div>
 
-        <div class="card">
-            <h3>🙏 Gurbani Kirtan</h3>
-            <p>
-                Listen to devotional Shabad Kirtan
-                and connect with the message of Gurbani.
-            </p>
-        </div>
+<div class="card">
+<div class="card-content">
+<h3>Four Sahibzaade</h3>
+<p>Remember the courage, sacrifice and faith of the Chaar Sahibzaade.</p>
+</div>
+</div>
 
-        <div class="card">
-            <h3>📖 Gurbani Katha</h3>
-            <p>
-                Explore spiritual explanations,
-                Sikh teachings and Guru Sahibaan's wisdom.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>🪯 Sikh History</h3>
-            <p>
-                Remember the sacrifices, legacy
-                and inspiring stories of Sikh history.
-            </p>
-        </div>
-
-    </div>
+<div class="card">
+<div class="card-content">
+<h3>Sikh Heritage</h3>
+<p>Discover historic Gurdwaras, Sikh traditions and important events.</p>
+</div>
+</div>
+</div>
 </section>
 
-<section class="container">
-    <div class="announcement">
-        ਸਰਬੱਤ ਦਾ ਭਲਾ।
-        May peace, kindness and Chardi Kala
-        be with everyone.
-    </div>
-</section>
-
-<section class="container admin" id="admin">
-    <h2>Admin Control Room</h2>
-    <p class="subtitle">Manage public announcements.</p>
-
-    <div class="panel">
-        <label for="newAnnouncement">New Announcement</label>
-
-        <textarea
-            id="newAnnouncement"
-            placeholder="Enter Punjabi or English announcement...">
-        </textarea>
-
-        <button class="btn" onclick="publishAnnouncement()">
-            UPDATE ANNOUNCEMENT
-        </button>
-
-        <button class="btn" onclick="resetAnnouncement()">
-            RESET
-        </button>
-
-        <p id="status" class="gold"></p>
-    </div>
+<section class="container" id="about">
+<div class="banner">
+<h2 style="color:#e8bd62;margin-bottom:12px">About IKONKAR MEDIA</h2>
+<p>
+IKONKAR MEDIA is dedicated to sharing Gurbani Kirtan,
+Sikh religious programmes, Katha, Naam Simran and Sikh history.
+Our aim is to connect Sangat with Gurbani and the teachings
+of Sri Guru Granth Sahib Ji.
+</p>
+<br>
+<strong>ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ । ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ ।</strong>
+</div>
 </section>
 
 <footer>
-    <strong class="gold">IKONKAR MEDIA</strong>
-    <br>
-    Gurbani • Kirtan • Sikhism
-    <br><br>
-    All Rights Reserved by Ikonkar Media
+<strong>IKONKAR MEDIA</strong>
+<br>Gurbani • Kirtan • Sikhism
+<br><br>
+All Rights Reserved by Ikonkar Media
 </footer>
-
-<script>
-const originalAnnouncement =
-"ਧੰਨ ਧੰਨ ਸ੍ਰੀ ਗੁਰੂ ਸਾਹਿਬਾਨ ਜੀ। IKONKAR MEDIA ਵੱਲੋਂ ਸੰਗਤਾਂ ਦਾ ਜੀ ਆਇਆਂ ਨੂੰ। Welcome to IKONKAR MEDIA.";
-
-function publishAnnouncement() {
-    const text = document
-        .getElementById("newAnnouncement")
-        .value.trim();
-
-    if (!text) {
-        document.getElementById("status").textContent =
-            "Please enter an announcement.";
-        return;
-    }
-
-    document.getElementById("announcement").textContent = text;
-
-    try {
-        localStorage.setItem("ikonkarAnnouncement", text);
-    } catch (e) {}
-
-    document.getElementById("status").textContent =
-        "Announcement updated successfully!";
-}
-
-function resetAnnouncement() {
-    document.getElementById("announcement").textContent =
-        originalAnnouncement;
-
-    document.getElementById("newAnnouncement").value = "";
-
-    try {
-        localStorage.removeItem("ikonkarAnnouncement");
-    } catch (e) {}
-
-    document.getElementById("status").textContent =
-        "Announcement reset.";
-}
-
-try {
-    const saved = localStorage.getItem("ikonkarAnnouncement");
-
-    if (saved) {
-        document.getElementById("announcement").textContent = saved;
-    }
-} catch (e) {}
-</script>
 
 </body>
 </html>
