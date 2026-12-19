@@ -4,49 +4,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IKONKAR MEDIA | Official Website</title>
+<title>IKONKAR MEDIA.INC | Sikh Heritage & Live TV</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:#101116;color:#fff;font-family:Arial,sans-serif}
-header{background:#151922;padding:18px 5%;border-bottom:1px solid #343943}
-.nav{max-width:1250px;margin:auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:25px;font-weight:bold;color:#e8bd62;letter-spacing:2px}
-.logo small{display:block;color:white;font-size:10px;letter-spacing:3px;margin-top:5px}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#e8bd62}
-.hero{text-align:center;padding:85px 20px;background:linear-gradient(120deg,#171c27,#282419,#11151e)}
-.hero .tag{color:#e8bd62;letter-spacing:4px}
-.hero h1{font-size:clamp(38px,7vw,68px);margin:20px 0}
-.hero p{max-width:750px;margin:auto;color:#d0d0d0;line-height:1.8}
-.btn{display:inline-block;background:#e8bd62;color:#171717;padding:13px 25px;text-decoration:none;font-weight:bold;border-radius:4px;margin-top:25px}
-.container{max-width:1250px;margin:auto;padding:45px 20px}
-.heading{font-size:28px;margin-bottom:10px}
-.subheading{color:#aaa;margin-bottom:25px;line-height:1.6}
-.live-grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}
-.panel{background:#1b202b;border:1px solid #343943;border-radius:9px;padding:16px}
-.live-label{color:#ff6262;font-weight:bold;margin-bottom:15px}
-.player{display:flex;justify-content:center;overflow:hidden;background:#000;border-radius:6px}
-.player iframe{flex:0 0 640px;max-width:none}
-.side-title{color:#e8bd62;margin-bottom:15px}
-.item{padding:14px 0;border-bottom:1px solid #343943}
-.item:last-child{border:0}
-.item span{display:block;color:#aaa;font-size:13px;margin-top:5px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#1b202b;border:1px solid #343943;border-radius:9px;overflow:hidden}
-.card-content{padding:20px}
-.card h3{color:#e8bd62;margin-bottom:10px}
-.card p{color:#bbb;line-height:1.7;font-size:14px}
-.icon{font-size:32px;margin-bottom:12px}
-.banner{padding:30px;background:linear-gradient(100deg,#292419,#1b202b);border-left:4px solid #e8bd62;border-radius:5px;line-height:1.8}
-footer{background:#090c12;text-align:center;padding:35px 15px;color:#aaa;line-height:1.8;border-top:1px solid #343943}
-footer strong{color:#e8bd62}
-@media(max-width:800px){
-.live-grid,.grid{grid-template-columns:1fr}
-.nav{flex-direction:column;align-items:flex-start}
-nav{gap:13px}
-.container{padding:32px 15px}
+:root {
+ --gold:#e4b64d;
+ --dark:#0c1520;
+ --panel:#192737;
+ --border:#394b60;
+ --white:#fff;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;background:var(--dark);color:white;
+ font-family:Arial,Helvetica,sans-serif;
+}
+header{
+ position:sticky;top:0;z-index:100;
+ background:#0a111b;border-bottom:2px solid var(--gold);
+ padding:15px 4%;display:flex;align-items:center;
+ justify-content:space-between;gap:15px;flex-wrap:wrap;
+}
+.logo{font-size:25px;font-weight:bold;color:var(--gold)}
+.logo span{color:white}
+nav{display:flex;gap:7px;flex-wrap:wrap}
+button{
+ background:#26394e;color:white;border:1px solid #52647a;
+ padding:11px 15px;border-radius:5px;cursor:pointer;
+ font-weight:bold;
+}
+button:hover{background:var(--gold);color:#111}
+.hero{
+ padding:65px 15px;text-align:center;
+ background:linear-gradient(130deg,#152d43,#61461c,#101c2c);
+}
+.hero h1{font-size:43px;color:var(--gold)}
+.hero p{line-height:1.8}
+.container{max-width:1250px;margin:auto;padding:25px 18px}
+.section-title{
+ color:var(--gold);border-bottom:1px solid #66552f;
+ padding-bottom:12px;margin-top:30px;
+}
+.page{display:none}
+.page.active{display:block}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(225px,1fr));
+ gap:18px;
+}
+.card{
+ background:var(--panel);border:1px solid var(--border);
+ border-radius:10px;overflow:hidden;
+}
+.card img{
+ width:100%;height:190px;object-fit:cover;
+ background:#29394a;
+}
+.card-content{padding:15px}
+.card h3{color:var(--gold);margin-top:0}
+.card p{color:#d5dce4;line-height:1.6}
+.card button{margin-top:8px}
+.article{
+ background:var(--panel);border:1px solid var(--border);
+ padding:22px;border-radius:10px;line-height:1.9;
+ margin:15px 0;
+}
+.article img{
+ width:100%;max-height:430px;object-fit:contain;
+ border-radius:8px;background:#101923;
+}
+.back{margin-bottom:15px}
+.player{
+ width:100%;aspect-ratio:16/9;border:0;border-radius:10px;
+ background:black;
+}
+.livebox{
+ background:var(--panel);padding:18px;border-radius:10px;
+ border:1px solid var(--gold);
+}
+.live-label{color:#ff5959;font-weight:bold}
+.badge{
+ display:inline-block;background:#6a2020;padding:5px 10px;
+ border-radius:4px;font-size:12px;margin-bottom:8px;
+}
+.gallery img{height:220px}
+footer{
+ background:#070c12;text-align:center;
+ padding:35px 15px;margin-top:40px;
+ border-top:3px solid var(--gold);
+}
+.footer-frame{
+ max-width:900px;margin:20px auto;padding:25px;
+ border:2px solid var(--gold);border-radius:12px;
+}
+.footer-brand{
+ font-size:30px;font-weight:bold;
+ color:var(--gold);letter-spacing:2px;
+}
+footer p{color:#bbb;line-height:1.8}
+a{color:var(--gold)}
+.small{font-size:13px;color:#aaa}
+@media(max-width:600px){
+ .hero h1{font-size:29px}
+ header{justify-content:center}
+ nav{justify-content:center}
+ nav button{padding:9px;font-size:12px}
 }
 </style>
 </head>
@@ -54,177 +116,460 @@ nav{gap:13px}
 <body>
 
 <header>
-<div class="nav">
-<div class="logo">
-IKONKAR MEDIA
-<small>GURBANI • KIRTAN • SIKHISM</small>
-</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#live">Live TV</a>
-<a href="#programmes">Programmes</a>
-<a href="#kirtan">Gurbani Kirtan</a>
-<a href="#sikhism">Sikhism</a>
-<a href="#about">About Us</a>
-</nav>
-</div>
+ <div class="logo">IKONKAR <span>MEDIA.INC</span></div>
+ <nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('gurus')">10 Gurus</button>
+  <button onclick="showPage('history')">Sikh History</button>
+  <button onclick="showPage('takhts')">Five Takhts</button>
+  <button onclick="showPage('gurdwaras')">Gurdwaras</button>
+  <button onclick="showPage('gallery')">Photo Gallery</button>
+  <button onclick="showPage('livetv')">Live TV</button>
+  <button onclick="showPage('sukhmani')">Sukhmani Sahib</button>
+ </nav>
 </header>
 
-<section class="hero" id="home">
-<div class="tag">ੴ WAHEGURU JI</div>
-<h1>IKONKAR MEDIA</h1>
-<p>
-Welcome to IKONKAR MEDIA, your destination for Gurbani Kirtan,
-Shabad, Gurbani Vichaar, Katha, Sikh history and spiritual programmes.
-Stay connected with the Guru's teachings and the worldwide Sangat.
-</p>
-<a href="#live" class="btn">WATCH LIVE TV</a>
+<!-- HOME PAGE -->
+
+<section id="home" class="page active">
+ <div class="hero">
+  <h1>IKONKAR MEDIA.INC</h1>
+  <h2>ੴ ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ</h2>
+  <p>Gurbani • Sikh History • Sikh Heritage • Live Events</p>
+  <p>Connecting the Sangat through Gurbani, Sikhism and Live Coverage.</p>
+  <button onclick="showPage('livetv')">WATCH LIVE TV</button>
+  <button onclick="showPage('gallery')">EXPLORE PHOTO GALLERY</button>
+ </div>
+
+ <div class="container">
+  <h2 class="section-title">LIVE GURBANI KIRTAN</h2>
+  <div class="livebox">
+   <span class="live-label">● LIVE STREAM PLAYER</span>
+   <iframe class="player"
+    src="https://watch.livepush.io/live/embANwFSkccD0VlT"
+    allowfullscreen="true" frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture">
+   </iframe>
+   <p>Watch live Gurbani and religious programmes on IKONKAR MEDIA.</p>
+  </div>
+
+  <h2 class="section-title">LIVE COVERAGE CATEGORIES</h2>
+  <div class="grid" id="homeLive"></div>
+
+  <h2 class="section-title">EXPLORE SIKH HERITAGE</h2>
+  <div class="grid">
+   <div class="card">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guru_Nanak_Dev_Ji.jpg" alt="Guru Nanak Dev Ji">
+    <div class="card-content">
+     <h3>Ten Sikh Gurus</h3>
+     <p>Learn about the lives and teachings of the ten Gurus.</p>
+     <button onclick="showPage('gurus')">Explore Gurus</button>
+    </div>
+   </div>
+   <div class="card">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harmandir_Sahib.jpg" alt="Harmandir Sahib">
+    <div class="card-content">
+     <h3>Sikh Historical Places</h3>
+     <p>Explore the historic Gurdwaras and Takht Sahib.</p>
+     <button onclick="showPage('gurdwaras')">Explore Places</button>
+    </div>
+   </div>
+   <div class="card">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Guru_Gobind_Singh.jpg" alt="Guru Gobind Singh Ji">
+    <div class="card-content">
+     <h3>Sikh History</h3>
+     <p>Discover Sikh history, bravery and sacrifices.</p>
+     <button onclick="showPage('history')">Read History</button>
+    </div>
+   </div>
+  </div>
+ </div>
 </section>
 
-<section class="container" id="live">
-<h2 class="heading">🔴 IKONKAR MEDIA LIVE</h2>
-<p class="subheading">Live Gurbani Kirtan and spiritual programmes.</p>
+<!-- LIVE TV PAGE -->
 
-<div class="live-grid">
-<div class="panel">
-<div class="live-label">● LIVE BROADCAST</div>
-<div class="player">
-<iframe src="https://watch.livepush.io/live/embANwFSkccD0VlT" width="640" height="360" allowFullScreen="1" frameBorder="0"></iframe>
-</div>
-</div>
+<section id="livetv" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">IKONKAR MEDIA LIVE TV</h1>
+  <p>Live coverage of Sikh religious programmes, cultural events and community activities.</p>
 
-<div class="panel">
-<h3 class="side-title">Our Programmes</h3>
-<div class="item">
-<strong>Gurbani Kirtan</strong>
-<span>Shabad Kirtan and devotional music</span>
-</div>
-<div class="item">
-<strong>Gurbani Katha</strong>
-<span>Gurbani explanations and spiritual knowledge</span>
-</div>
-<div class="item">
-<strong>Waheguru Simran</strong>
-<span>Naam Simran and meditation</span>
-</div>
-<div class="item">
-<strong>Special Gurpurab Coverage</strong>
-<span>Live religious events and celebrations</span>
-</div>
-</div>
-</div>
+  <div class="livebox">
+   <span class="live-label">● LIVE PLAYER</span>
+   <iframe class="player"
+    src="https://watch.livepush.io/live/embANwFSkccD0VlT"
+    allowfullscreen="true" frameborder="0">
+   </iframe>
+   <p>Current embedded live stream. Availability depends on the broadcaster.</p>
+  </div>
+
+  <h2 class="section-title">OUR LIVE BROADCASTING CATEGORIES</h2>
+  <div class="grid" id="liveCategories"></div>
+
+  <h2 class="section-title">WATCH IKONKAR MEDIA ON YOUTUBE</h2>
+  <div class="article">
+   <h3>IKONKAR MEDIA YouTube Channel</h3>
+   <p>Watch our Gurbani Kirtan, Sikh events, religious programmes and live broadcasts.</p>
+   <button onclick="openChannel()">OPEN YOUTUBE CHANNEL</button>
+   <button onclick="openStreams()">WATCH LIVE STREAMS</button>
+  </div>
+ </div>
 </section>
 
-<section class="container" id="programmes">
-<h2 class="heading">Religious Programmes & Events</h2>
-<p class="subheading">Celebrating Sikh traditions, Gurpurabs and historic occasions.</p>
+<!-- TEN GURUS PAGE -->
 
-<div class="grid">
-<div class="card">
-<div class="card-content">
-<div class="icon">🙏</div>
-<h3>Gurpurab Samagam</h3>
-<p>Special Gurbani Kirtan, Katha and live coverage of Gurpurab celebrations.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<div class="icon">🪯</div>
-<h3>Sikh Shaheedi Diwas</h3>
-<p>Remembering the sacrifices and inspiring history of the Sikh Gurus and Sahibzaade.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<div class="icon">📖</div>
-<h3>Gurbani Vichaar</h3>
-<p>Spiritual discussions and explanations of the teachings of Sri Guru Granth Sahib Ji.</p>
-</div>
-</div>
-</div>
+<section id="gurus" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">THE TEN SIKH GURUS</h1>
+  <p>Learn about the ten Sikh Gurus, their lives, teachings and contributions.</p>
+  <div class="grid" id="guruGrid"></div>
+ </div>
 </section>
 
-<section class="container" id="kirtan">
-<h2 class="heading">Gurbani Kirtan & Simran</h2>
-<p class="subheading">Listen, remember and connect with Waheguru.</p>
+<!-- GURU ARTICLE PAGE -->
 
-<div class="grid">
-<div class="card">
-<div class="card-content">
-<div class="icon">🎵</div>
-<h3>Shabad Kirtan</h3>
-<p>Beautiful devotional Shabad Kirtan from renowned Ragi Jathas.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<div class="icon">🙏</div>
-<h3>Naam Simran</h3>
-<p>Experience peace through Waheguru Simran and meditation.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<div class="icon">🎙️</div>
-<h3>Katha Vichaar</h3>
-<p>Listen to Sikh religious teachings and Gurbani explanations.</p>
-</div>
-</div>
-</div>
+<section id="guruArticle" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('gurus')">← Back to Ten Gurus</button>
+  <div class="article" id="guruContent"></div>
+ </div>
 </section>
 
-<section class="container" id="sikhism">
-<h2 class="heading">Explore Sikhism</h2>
-<p class="subheading">Learn about Sikh history, Gurus and spiritual heritage.</p>
+<!-- HISTORY PAGE -->
 
-<div class="grid">
-<div class="card">
-<div class="card-content">
-<h3>Sikh Gurus</h3>
-<p>Learn about the lives and teachings of the Ten Sikh Gurus.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<h3>Four Sahibzaade</h3>
-<p>Remember the courage, sacrifice and faith of the Chaar Sahibzaade.</p>
-</div>
-</div>
-
-<div class="card">
-<div class="card-content">
-<h3>Sikh Heritage</h3>
-<p>Discover historic Gurdwaras, Sikh traditions and important events.</p>
-</div>
-</div>
-</div>
+<section id="history" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">SIKH HISTORY & HERITAGE</h1>
+  <p>Explore the important chapters of Sikh history.</p>
+  <div class="grid" id="historyGrid"></div>
+ </div>
 </section>
 
-<section class="container" id="about">
-<div class="banner">
-<h2 style="color:#e8bd62;margin-bottom:12px">About IKONKAR MEDIA</h2>
-<p>
-IKONKAR MEDIA is dedicated to sharing Gurbani Kirtan,
-Sikh religious programmes, Katha, Naam Simran and Sikh history.
-Our aim is to connect Sangat with Gurbani and the teachings
-of Sri Guru Granth Sahib Ji.
-</p>
-<br>
-<strong>ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ । ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ ।</strong>
-</div>
+<section id="historyArticle" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('history')">← Back to History</button>
+  <div class="article" id="historyContent"></div>
+ </div>
 </section>
+
+<!-- FIVE TAKHTS -->
+
+<section id="takhts" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">FIVE SIKH TAKHT SAHIB</h1>
+  <p>The five historic seats of Sikh authority.</p>
+  <div class="grid" id="takhtGrid"></div>
+ </div>
+</section>
+
+<!-- GURDWARAS -->
+
+<section id="gurdwaras" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">HISTORIC GURDWARAS</h1>
+  <p>Explore sacred Sikh Gurdwaras across India and around the world.</p>
+  <div class="grid" id="gurdwaraGrid"></div>
+ </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section id="gallery" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">SIKH HISTORICAL PHOTO GALLERY</h1>
+  <p>Photographs of Sikh Gurus, historical Gurdwaras, Takht Sahib, Sikh warriors and heritage.</p>
+  <div class="grid gallery" id="galleryGrid"></div>
+ </div>
+</section>
+
+<!-- SUKHMANI SAHIB -->
+
+<section id="sukhmani" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">ਸੁਖਮਨੀ ਸਾਹਿਬ | SUKHMANI SAHIB</h1>
+  <div class="article">
+   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harmandir_Sahib.jpg" alt="Harmandir Sahib">
+   <h2>About Sukhmani Sahib</h2>
+   <p>Sukhmani Sahib is a sacred Bani composed by Sri Guru Arjan Dev Ji and included in Sri Guru Granth Sahib Ji.</p>
+   <p>It teaches Naam Simran, peace, devotion and spiritual wisdom.</p>
+   <button onclick="window.open('https://www.sikhitothemax.org/','_blank')">READ GURBANI</button>
+   <button onclick="window.open('https://www.youtube.com/results?search_query=Sukhmani+Sahib+Path','_blank')">LISTEN TO PATH</button>
+  </div>
+ </div>
+</section>
+
+<!-- GURBANI PAGE -->
+
+<section id="gurbani" class="page">
+ <div class="container">
+  <button class="back" onclick="showPage('home')">← Home</button>
+  <h1 class="section-title">GURBANI & SIMRAN</h1>
+  <div class="grid">
+   <div class="card"><div class="card-content">
+    <h3>Gurbani Kirtan</h3>
+    <p>Listen to Gurbani Shabad Kirtan.</p>
+    <button onclick="searchYouTube('Gurbani Kirtan')">Listen</button>
+   </div></div>
+   <div class="card"><div class="card-content">
+    <h3>Waheguru Simran</h3>
+    <p>Naam Simran and meditation.</p>
+    <button onclick="searchYouTube('Waheguru Simran')">Listen</button>
+   </div></div>
+   <div class="card"><div class="card-content">
+    <h3>Shabad Kirtan</h3>
+    <p>Beautiful Gurbani Shabad.</p>
+    <button onclick="searchYouTube('Shabad Kirtan')">Listen</button>
+   </div></div>
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
 
 <footer>
-<strong>IKONKAR MEDIA</strong>
-<br>Gurbani • Kirtan • Sikhism
-<br><br>
-All Rights Reserved by Ikonkar Media
+ <div class="footer-frame">
+  <div class="footer-brand">IKONKAR MEDIA.INC</div>
+  <h2>ੴ ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ</h2>
+  <p>Gurbani | Sikh History | Sikh Heritage | Live Events</p>
+  <p>Serving the Sangat through Sikhism, Gurbani and community broadcasting.</p>
+  <p>All Rights Reserved by IKONKAR MEDIA.INC</p>
+ </div>
+
+ <div class="footer-frame">
+  <h2>OUR YOUTUBE CHANNEL</h2>
+  <h3>IKONKAR MEDIA</h3>
+  <p>@Ikonkarmedia1</p>
+  <button onclick="openChannel()">▶ VISIT YOUTUBE CHANNEL</button>
+  <button onclick="openStreams()">WATCH OUR LIVE STREAMS</button>
+ </div>
+
+ <p>© 2026 IKONKAR MEDIA.INC. All Rights Reserved.</p>
 </footer>
+
+<script>
+
+// PAGE NAVIGATION
+
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ const page=document.getElementById(id);
+ if(page) page.classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// EXTERNAL LINKS
+
+function openChannel(){
+ window.open('https://www.youtube.com/@Ikonkarmedia1','_blank');
+}
+function openStreams(){
+ window.open('https://www.youtube.com/@Ikonkarmedia1/streams','_blank');
+}
+function searchYouTube(term){
+ window.open('https://www.youtube.com/results?search_query='+encodeURIComponent(term),'_blank');
+}
+
+// IMAGE FALLBACK
+
+function imageFallback(img){
+ img.onerror=null;
+ img.src='https://placehold.co/900x600/192737/e4b64d?text='+encodeURIComponent(img.alt||'Sikh Heritage');
+}
+
+// TEN GURUS DATA
+
+const gurus=[
+ ['Guru Nanak Dev Ji','1469–1539','Guru_Nanak_Dev_Ji.jpg',
+ 'The first Sikh Guru and founder of Sikhism. He taught the message of One God, equality, honest living and sharing with others. His teachings are central to Sikh philosophy.'],
+ ['Guru Angad Dev Ji','1504–1552','Guru_Angad_Dev.jpg',
+ 'The second Sikh Guru. He developed and promoted the Gurmukhi script and strengthened the Sikh community.'],
+ ['Guru Amar Das Ji','1479–1574','Guru_Amar_Das.jpg',
+ 'The third Sikh Guru. He strengthened the institution of Langar and promoted equality and service.'],
+ ['Guru Ram Das Ji','1534–1581','Guru_Ram_Das.jpg',
+ 'The fourth Sikh Guru and founder of the city of Ramdaspur, now Amritsar.'],
+ ['Guru Arjan Dev Ji','1563–1606','Guru_Arjan_Dev.jpg',
+ 'The fifth Sikh Guru. He compiled the Adi Granth and oversaw the development of Sri Harmandir Sahib.'],
+ ['Guru Hargobind Sahib Ji','1595–1644','Guru_Hargobind.jpg',
+ 'The sixth Sikh Guru. He introduced the concept of Miri and Piri, representing spiritual and temporal responsibility.'],
+ ['Guru Har Rai Ji','1630–1661','Guru_Har_Rai.jpg',
+ 'The seventh Sikh Guru. He is remembered for compassion, service and care for nature.'],
+ ['Guru Har Krishan Ji','1656–1664','Guru_Har_Krishan.jpg',
+ 'The eighth Sikh Guru. He is remembered for helping people during an epidemic in Delhi.'],
+ ['Guru Tegh Bahadur Ji','1621–1675','Guru_Tegh_Bahadur.jpg',
+ 'The ninth Sikh Guru. He sacrificed his life defending freedom of religion and conscience.'],
+ ['Guru Gobind Singh Ji','1666–1708','Guru_Gobind_Singh.jpg',
+ 'The tenth Sikh Guru. He established the Khalsa in 1699 and declared Guru Granth Sahib Ji the eternal Guru of the Sikhs.']
+];
+
+const guruGrid=document.getElementById('guruGrid');
+
+gurus.forEach((g,i)=>{
+ guruGrid.innerHTML+=`
+ <div class="card">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${g[2]}" alt="${g[0]}" onerror="imageFallback(this)">
+  <div class="card-content">
+   <h3>${g[0]}</h3>
+   <p>${g[1]}</p>
+   <button onclick="openGuru(${i})">VIEW HISTORY</button>
+  </div>
+ </div>`;
+});
+
+function openGuru(i){
+ const g=gurus[i];
+ document.getElementById('guruContent').innerHTML=`
+  <h1>${g[0]}</h1>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${g[2]}" alt="${g[0]}" onerror="imageFallback(this)">
+  <h3>Life and Contributions</h3>
+  <p>${g[3]}</p>
+  <p><b>Period:</b> ${g[1]}</p>
+  <p>Learn more about the teachings and history of ${g[0]} through Sikh historical and educational resources.</p>
+ `;
+ showPage('guruArticle');
+}
+
+// SIKH HISTORY
+
+const histories=[
+ ['Baba Deep Singh Ji','Baba_Deep_Singh.jpg',
+ 'Baba Deep Singh Ji was a respected Sikh scholar and warrior. He is remembered for his devotion, courage and sacrifice.'],
+ ['Chaar Sahibzaade','Chaar_Sahibzaade.jpg',
+ 'The four sons of Guru Gobind Singh Ji are remembered for their extraordinary courage and sacrifices for their faith.'],
+ ['Mata Gujri Ji','Mata_Gujri.jpg',
+ 'Mata Gujri Ji was the mother of Guru Gobind Singh Ji and grandmother of the four Sahibzaade. She is remembered with deep respect.'],
+ ['Banda Singh Bahadur','Banda_Singh_Bahadur.jpg',
+ 'Banda Singh Bahadur was a Sikh military leader who played a significant role in the political history of Punjab.'],
+ ['Sikh Misls','Sikh_Misl.jpg',
+ 'The Sikh Misls were confederacies that played an important role in the development of Sikh political power in Punjab.'],
+ ['Maharaja Ranjit Singh','Maharaja_Ranjit_Singh.jpg',
+ 'Maharaja Ranjit Singh established the Sikh Empire and ruled from Lahore.'],
+ ['Khalsa Sajna Diwas','Khalsa.jpg',
+ 'In 1699, Guru Gobind Singh Ji established the Khalsa Panth at Anandpur Sahib.'],
+ ['Sikh Martyrs','Sikh_Warriors.jpg',
+ 'Sikh history includes generations of martyrs who stood for justice, faith and freedom of conscience.']
+];
+
+const historyGrid=document.getElementById('historyGrid');
+
+histories.forEach((h,i)=>{
+ historyGrid.innerHTML+=`
+ <div class="card">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${h[1]}" alt="${h[0]}" onerror="imageFallback(this)">
+  <div class="card-content">
+   <h3>${h[0]}</h3>
+   <p>${h[2].substring(0,100)}...</p>
+   <button onclick="openHistory(${i})">READ MORE</button>
+  </div>
+ </div>`;
+});
+
+function openHistory(i){
+ const h=histories[i];
+ document.getElementById('historyContent').innerHTML=`
+  <h1>${h[0]}</h1>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${h[1]}" alt="${h[0]}" onerror="imageFallback(this)">
+  <h3>Historical Information</h3>
+  <p>${h[2]}</p>
+ `;
+ showPage('historyArticle');
+}
+
+// FIVE TAKHTS
+
+const takhts=[
+ ['Sri Akal Takht Sahib','Akal_Takht.jpg','Amritsar, Punjab','The highest seat of Sikh temporal authority, located near Sri Harmandir Sahib.'],
+ ['Takht Sri Keshgarh Sahib','Takht_Keshgarh_Sahib.jpg','Anandpur Sahib, Punjab','The historic Takht associated with the creation of the Khalsa in 1699.'],
+ ['Takht Sri Damdama Sahib','Damdama_Sahib.jpg','Talwandi Sabo, Punjab','A major Sikh spiritual centre associated with Guru Gobind Singh Ji.'],
+ ['Takht Sri Patna Sahib','Takht_Patna_Sahib.jpg','Patna, Bihar','The birthplace of Guru Gobind Singh Ji.'],
+ ['Takht Sri Hazur Sahib','Hazur_Sahib.jpg','Nanded, Maharashtra','The historic place associated with the final days of Guru Gobind Singh Ji.']
+];
+
+function makeCards(data,id){
+ document.getElementById(id).innerHTML=data.map(x=>`
+ <div class="card">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${x[1]}" alt="${x[0]}" onerror="imageFallback(this)">
+  <div class="card-content">
+   <h3>${x[0]}</h3>
+   <p><b>${x[2]}</b></p>
+   <p>${x[3]}</p>
+  </div>
+ </div>`).join('');
+}
+makeCards(takhts,'takhtGrid');
+
+// HISTORIC GURDWARAS
+
+const gurdwaras=[
+ ['Sri Harmandir Sahib','Harmandir_Sahib.jpg','Amritsar, Punjab','One of the most important spiritual centres of Sikhism.'],
+ ['Sri Anandpur Sahib','Anandpur_Sahib.jpg','Anandpur Sahib, Punjab','Historic city where the Khalsa was established.'],
+ ['Gurdwara Bangla Sahib','Gurdwara_Bangla_Sahib.jpg','New Delhi','Famous Gurdwara associated with Guru Har Krishan Ji.'],
+ ['Gurdwara Sis Ganj Sahib','Gurdwara_Sis_Ganj_Sahib.jpg','Delhi','A historic Gurdwara commemorating Guru Tegh Bahadur Ji.'],
+ ['Gurdwara Baba Atal Rai Sahib','Baba_Atal_Rai.jpg','Amritsar, Punjab','Historic Gurdwara near Sri Harmandir Sahib.'],
+ ['Gurdwara Fatehgarh Sahib','Fatehgarh_Sahib.jpg','Fatehgarh Sahib, Punjab','A sacred place associated with the martyrdom of the younger Sahibzaade.'],
+ ['Gurdwara Dukh Niwaran Sahib','Dukh_Niwaran_Sahib.jpg','Patiala, Punjab','A historic Sikh place of worship in Patiala.'],
+ ['Gurdwara Sri Tarn Taran Sahib','Tarn_Taran_Sahib.jpg','Tarn Taran, Punjab','A historic Gurdwara founded by Guru Arjan Dev Ji.'],
+ ['Gurdwara Nankana Sahib','Nankana_Sahib.jpg','Pakistan','The birthplace of Guru Nanak Dev Ji.'],
+ ['Gurdwara Kartarpur Sahib','Kartarpur_Sahib.jpg','Pakistan','Associated with the final years of Guru Nanak Dev Ji.']
+];
+
+makeCards(gurdwaras,'gurdwaraGrid');
+
+// FULL PHOTO GALLERY
+
+const gallery=[
+ ...gurus.map(g=>[g[0],g[2]]),
+ ...takhts.map(t=>[t[0],t[1]]),
+ ...gurdwaras.map(g=>[g[0],g[1]]),
+ ['Baba Deep Singh Ji','Baba_Deep_Singh.jpg'],
+ ['Chaar Sahibzaade','Chaar_Sahibzaade.jpg'],
+ ['Mata Gujri Ji','Mata_Gujri.jpg'],
+ ['Banda Singh Bahadur','Banda_Singh_Bahadur.jpg'],
+ ['Maharaja Ranjit Singh','Maharaja_Ranjit_Singh.jpg'],
+ ['Sikh Heritage','Sikh_Warriors.jpg'],
+ ['Khalsa','Khalsa.jpg']
+];
+
+document.getElementById('galleryGrid').innerHTML=gallery.map(g=>`
+ <div class="card">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/${g[1]}" alt="${g[0]}" onerror="imageFallback(this)">
+  <div class="card-content"><h3>${g[0]}</h3></div>
+ </div>`).join('');
+
+// LIVE COVERAGE
+
+const live=[
+ ['Kabaddi Live','🏆','Live coverage of Kabaddi matches, tournaments and sports programmes.','Kabaddi Live Punjab'],
+ ['Nagar Kirtan Live','🙏','Coverage of Nagar Kirtan, religious processions and Sikh celebrations.','Nagar Kirtan Live'],
+ ['Sikhism Live','ੴ','Sikh religious programmes, Sikh heritage and spiritual broadcasts.','Sikhism Live'],
+ ['Gurpurab Live','🌸','Live coverage of Gurpurab celebrations and religious programmes.','Gurpurab Live'],
+ ['Gurbani Kirtan Live','🎵','Live Gurbani Kirtan, Shabad and Naam Simran.','Gurbani Kirtan Live'],
+ ['Sikh Religious Events','📺','Sikh religious events, Samagams, Kirtan programmes and celebrations.','Sikh Religious Events Live'],
+ ['Shaheedi Samagam Live','🕯️','Coverage of Sikh martyrdom remembrance programmes and Samagams.','Sikh Shaheedi Samagam Live'],
+ ['Sikh Events Live','📡','Community events, Sikh gatherings and special broadcasts.','Sikh Events Live']
+];
+
+function liveCard(item){
+ return `
+ <div class="card">
+  <div class="card-content">
+   <span class="badge">LIVE COVERAGE CATEGORY</span>
+   <h3>${item[1]} ${item[0]}</h3>
+   <p>${item[2]}</p>
+   <button onclick="searchYouTube('${item[3]}')">FIND LIVE COVERAGE</button>
+   <button onclick="openStreams()">OUR YOUTUBE STREAMS</button>
+  </div>
+ </div>`;
+}
+document.getElementById('liveCategories').innerHTML=live.map(liveCard).join('');
+document.getElementById('homeLive').innerHTML=live.slice(0,4).map(liveCard).join('');
+
+</script>
 
 </body>
 </html>
