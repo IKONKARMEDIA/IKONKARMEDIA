@@ -4,348 +4,329 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IKONKAR MEDIA | Gurbani & Sikh History</title>
+<title>IKONKAR MEDIA | Sikh Heritage & Gurbani</title>
+
 <style>
-:root{
-  --gold:#d6ad55;
-  --gold2:#f4d98b;
-  --black:#080808;
-  --panel:#171717;
-  --text:#f5f1e8;
+:root {
+  --gold: #e8bd55;
+  --gold-light: #ffe6a0;
+  --black: #080808;
+  --panel: #15120d;
 }
-*{box-sizing:border-box}
-body{
-  margin:0;
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
   background:var(--black);
-  color:var(--text);
+  color:#fff;
   font-family:Arial, sans-serif;
 }
-header{
-  position:sticky;top:0;z-index:10;
-  background:#080808f5;
-  border-bottom:1px solid var(--gold);
-  padding:15px;
-  text-align:center;
+header {
+  position:sticky;top:0;z-index:100;
+  background:rgba(5,5,5,.97);
+  border-bottom:1px solid #9c762d;
+  padding:13px 4%;
 }
-.logo{
-  color:var(--gold2);
-  font-size:27px;
-  font-weight:bold;
-  letter-spacing:3px;
+.top {
+  display:flex;align-items:center;justify-content:space-between;
+  flex-wrap:wrap;gap:14px;
 }
-nav{
-  display:flex;flex-wrap:wrap;
-  justify-content:center;gap:8px;
-  margin-top:14px;
+.logo {
+  color:var(--gold);
+  font-size:24px;font-weight:900;letter-spacing:2px;
 }
-nav button,.gold-button{
-  background:transparent;
-  color:var(--gold2);
-  border:1px solid var(--gold);
-  border-radius:5px;
-  padding:10px 14px;
-  cursor:pointer;
-  font-weight:bold;
+nav {display:flex;flex-wrap:wrap;gap:8px}
+nav button {
+  background:transparent;color:white;
+  border:1px solid #9c762d;
+  padding:10px 13px;border-radius:5px;
+  cursor:pointer;font-weight:bold;
 }
-nav button:hover,.gold-button:hover{
-  background:var(--gold);
-  color:#080808;
+nav button:hover,nav button.active {
+  background:var(--gold);color:#080808;
 }
-.page{
-  display:none;
-  max-width:1150px;
-  margin:auto;
-  padding:28px 18px;
-}
-.page.active{display:block}
-.hero{
-  min-height:390px;
+section {display:none;padding:45px 5%;min-height:75vh}
+section.active {display:block}
+.hero {
+  min-height:570px;
   display:flex;align-items:center;justify-content:center;
   text-align:center;
   background:
-    linear-gradient(#0009,#000b),
+    linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.25),rgba(0,0,0,.75)),
     url("https://harjyo.com/static/gallery/hd/harmandir-sahib-night-reflection.jpg")
     center/cover;
-  border-bottom:2px solid var(--gold);
-  padding:35px 18px;
 }
-.hero h1{
-  color:var(--gold2);
-  font-size:clamp(30px,5vw,55px);
-  letter-spacing:3px;
+.hero-content {padding:35px 15px}
+.hero h1 {
+  font-size:clamp(38px,7vw,76px);
+  color:#ffdb77;
+  text-shadow:0 3px 15px #000;
+  margin-bottom:15px;
 }
-.hero p{font-size:18px;line-height:1.7}
-h2{
-  color:var(--gold2);
-  text-align:center;
-  letter-spacing:2px;
-  margin:15px 0 25px;
+.hero p {font-size:19px;line-height:1.7}
+.gold-btn {
+  display:inline-block;
+  background:linear-gradient(135deg,#fff0b0,#c28b25);
+  color:#090909;text-decoration:none;
+  padding:13px 23px;border-radius:5px;
+  margin:15px 6px;font-weight:bold;
 }
-h3{color:var(--gold2)}
-.card-grid{
+.heading {
+  text-align:center;color:var(--gold);
+  font-size:clamp(28px,5vw,43px);
+  margin-bottom:12px;
+}
+.subheading {
+  text-align:center;color:#d5c39d;
+  margin-bottom:30px;line-height:1.6;
+}
+.livebox {
+  max-width:950px;margin:auto;
+  background:#111;border:2px solid #a77d2b;
+  padding:12px;border-radius:10px;
+}
+.livebox iframe {
+  width:100%;height:520px;border:0;
+  display:block;border-radius:5px;
+}
+.youtube-card {
+  text-align:center;max-width:700px;
+  margin:30px auto;padding:35px 20px;
+  background:linear-gradient(145deg,#21190c,#090909);
+  border:1px solid var(--gold);border-radius:12px;
+}
+.youtube-card h2 {color:var(--gold);margin:15px}
+.youtube-icon {font-size:60px;color:#ff3030}
+.grid {
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:22px;max-width:1250px;margin:auto;
 }
-.card{
-  background:var(--panel);
-  border:1px solid #80652e;
-  border-radius:9px;
-  padding:20px;
+.guru-card {
+  background:linear-gradient(145deg,#211a0e,#090909);
+  border:1px solid #a47b32;
+  border-radius:10px;overflow:hidden;
   text-align:center;
+  box-shadow:0 5px 20px #000;
+  transition:.25s;
 }
-.card p{line-height:1.6;color:#ddd}
-.card img{
-  width:100%;height:190px;
-  object-fit:cover;border-radius:6px;
-  background:#222;
+.guru-card:hover {
+  transform:translateY(-5px);
+  border-color:#ffe5a0;
+  box-shadow:0 0 20px #a77d2b66;
 }
-.path-card{
-  text-align:left;
-  padding:22px;
+.guru-card img {
+  width:100%;height:275px;object-fit:cover;
+  display:block;background:#211a0e;
 }
-.path-card .gold-button{margin-top:10px}
-.bani-text{
-  display:none;
-  margin-top:18px;
-  padding:18px;
-  background:#090909;
-  border:1px solid var(--gold);
-  border-radius:6px;
-  white-space:pre-wrap;
-  line-height:2;
-  font-size:19px;
-  color:#f5e8c7;
-  max-height:500px;
-  overflow:auto;
+.guru-card h3 {
+  color:var(--gold-light);padding:14px 8px 5px;
+  font-size:17px;
 }
-.notice{
-  color:#e5c77c;
-  font-size:14px;
-  line-height:1.7;
+.guru-card p {color:#c6b58e;padding:0 8px 15px;font-size:13px}
+.gallery-card {
+  background:#15120d;border:1px solid #8b692e;
+  border-radius:9px;overflow:hidden;text-align:center;
 }
-.player-wrap{
-  max-width:680px;
-  margin:20px auto;
-  padding:15px;
-  background:var(--panel);
-  border:1px solid var(--gold);
-  text-align:center;
+.gallery-card img {
+  width:100%;height:230px;object-fit:cover;display:block;
 }
-.player-wrap iframe{
-  width:640px;
-  height:360px;
-  max-width:100%;
-  border:0;
-}
-footer{
-  border-top:1px solid var(--gold);
-  padding:30px 15px;
-  text-align:center;
-  color:#c9b477;
+.gallery-card h3 {padding:14px;color:var(--gold)}
+footer {
+  text-align:center;background:#050505;
+  border-top:1px solid #8c692e;
+  padding:28px 12px;color:#c7b58d;
   line-height:2;
 }
-a{color:var(--gold2)}
-@media(max-width:600px){
-  .logo{font-size:21px}
-  nav button{padding:9px;font-size:12px}
-  .page{padding:22px 12px}
-  .hero{min-height:300px}
-  .bani-text{font-size:17px}
+footer strong {color:var(--gold)}
+@media(max-width:650px) {
+  header {padding:12px}
+  .top {justify-content:center}
+  .logo {width:100%;text-align:center}
+  nav {justify-content:center}
+  nav button {padding:9px 10px;font-size:12px}
+  section {padding:32px 13px}
+  .hero {min-height:470px}
+  .livebox iframe {height:250px}
+  .guru-card img {height:260px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
+ <div class="top">
   <div class="logo">ੴ IKONKAR MEDIA</div>
   <nav>
-    <button onclick="showPage('home')">HOME</button>
-    <button onclick="showPage('live')">LIVE TV</button>
-    <button onclick="showPage('gurus')">10 GURUS</button>
-    <button onclick="showPage('gallery')">GALLERY</button>
-    <button onclick="showPage('path')">5 PATH</button>
-    <button onclick="showPage('youtube')">YOUTUBE</button>
+   <button class="active" onclick="showPage('home',this)">HOME</button>
+   <button onclick="showPage('live',this)">LIVE TV</button>
+   <button onclick="showPage('gurus',this)">10 GURUS</button>
+   <button onclick="showPage('gallery',this)">GALLERY</button>
+   <button onclick="showPage('youtube',this)">YOUTUBE</button>
   </nav>
+ </div>
 </header>
 
-<section class="hero" id="hero">
-  <div>
-    <h1>ੴ IKONKAR MEDIA</h1>
-    <p>Gurbani Kirtan • Sikh History • Sikhism</p>
-    <p>ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖਾਲਸਾ ॥ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫਤਹਿ ॥</p>
-    <button class="gold-button" onclick="showPage('live')">WATCH LIVE</button>
+<!-- HOME -->
+<section id="home" class="active" style="padding:0">
+ <div class="hero">
+  <div class="hero-content">
+   <h1>ੴ IKONKAR MEDIA</h1>
+   <p>Gurbani Kirtan • Sikh History • Sikh Heritage</p>
+   <p>ਸਰਬੱਤ ਦਾ ਭਲਾ 🙏</p>
+   <a class="gold-btn" href="#" onclick="showPage('live',document.querySelectorAll('nav button')[1]);return false;">WATCH LIVE</a>
+   <a class="gold-btn" href="https://www.youtube.com/@Ikonkarmedia1" target="_blank">VISIT YOUTUBE</a>
   </div>
+ </div>
 </section>
 
-<main>
-<section class="page active" id="home">
-  <h2>WELCOME TO IKONKAR MEDIA</h2>
-  <div class="card">
-    <h3>ੴ ਸਤਿਨਾਮੁ ਵਾਹਿਗੁਰੂ</h3>
-    <p>
-      Welcome to Ik Onkar Media, a platform dedicated to Gurbani Kirtan,
-      Sikh history, Sikh heritage and spiritual programmes.
-      Join us for Gurbani, Nitnem Path, Sikh events and live programmes.
-    </p>
-    <p>ਸਰਬੱਤ ਦਾ ਭਲਾ।</p>
-    <button class="gold-button" onclick="showPage('path')">READ NITNEM PATH</button>
-  </div>
+<!-- LIVE TV -->
+<section id="live">
+ <h1 class="heading">LIVE GURBANI TV</h1>
+ <p class="subheading">Watch live Gurbani Kirtan and Sikh programmes on IKONKAR MEDIA.</p>
+ <div class="livebox">
+  <iframe
+   src="https://watch.livepush.io/live/emPzE5BwIvj5sAa3"
+   allowfullscreen="true"
+   allow="autoplay; fullscreen">
+  </iframe>
+ </div>
 </section>
 
-<section class="page" id="live">
-  <h2>IKONKAR MEDIA LIVE TV</h2>
-  <div class="player-wrap">
-    <h3>LIVE GURBANI & SIKHISM</h3>
-    <iframe
-      src="https://watch.livepush.io/live/embANwFSkccD0VlT"
-      width="640" height="360"
-      allowfullscreen="1"
-      frameborder="0">
-    </iframe>
-    <p class="notice">Join our live Gurbani Kirtan and Sikhism programmes.</p>
+<!-- TEN GURUS -->
+<section id="gurus">
+ <h1 class="heading">ੴ THE TEN SIKH GURUS ੴ</h1>
+ <p class="subheading">
+  ਦਸ ਗੁਰੂ ਸਾਹਿਬਾਨ<br>
+  Explore the ten revered Sikh Gurus through individual traditional portraits.
+ </p>
+
+ <div class="grid">
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-nanak-dev-ji.jpg" alt="Sri Guru Nanak Dev Ji">
+   <h3>1. Sri Guru Nanak Dev Ji</h3><p>1469–1539</p>
   </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-angad-dev-ji.jpg" alt="Sri Guru Angad Dev Ji">
+   <h3>2. Sri Guru Angad Dev Ji</h3><p>1504–1552</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-amar-das-ji.jpg" alt="Sri Guru Amar Das Ji">
+   <h3>3. Sri Guru Amar Das Ji</h3><p>1479–1574</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-ram-das-ji.jpg" alt="Sri Guru Ram Das Ji">
+   <h3>4. Sri Guru Ram Das Ji</h3><p>1534–1581</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-arjan-dev-ji.jpg" alt="Sri Guru Arjan Dev Ji">
+   <h3>5. Sri Guru Arjan Dev Ji</h3><p>1563–1606</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-hargobind-sahib-ji.jpg" alt="Sri Guru Hargobind Sahib Ji">
+   <h3>6. Sri Guru Hargobind Sahib Ji</h3><p>1595–1644</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-har-rai-ji.jpg" alt="Sri Guru Har Rai Ji">
+   <h3>7. Sri Guru Har Rai Ji</h3><p>1630–1661</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-harkrishan-sahib-ji.jpg" alt="Sri Guru Harkrishan Sahib Ji">
+   <h3>8. Sri Guru Harkrishan Sahib Ji</h3><p>1656–1664</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-teg-bahadur-ji.jpg" alt="Sri Guru Tegh Bahadur Ji">
+   <h3>9. Sri Guru Tegh Bahadur Ji</h3><p>1621–1675</p>
+  </div>
+
+  <div class="guru-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/gurus/sri-guru-gobind-singh-ji.jpg" alt="Sri Guru Gobind Singh Ji">
+   <h3>10. Sri Guru Gobind Singh Ji</h3><p>1666–1708</p>
+  </div>
+
+ </div>
+ <p class="subheading" style="margin-top:30px">
+  The Sikh tradition also reveres Sri Guru Granth Sahib Ji as the eternal Guru.
+ </p>
 </section>
 
-<section class="page" id="gurus">
-  <h2>THE TEN SIKH GURUS</h2>
-  <div class="card-grid">
-    <div class="card"><h3>1. Guru Nanak Dev Ji</h3><p>Founder of Sikhism</p></div>
-    <div class="card"><h3>2. Guru Angad Dev Ji</h3><p>Second Sikh Guru</p></div>
-    <div class="card"><h3>3. Guru Amar Das Ji</h3><p>Third Sikh Guru</p></div>
-    <div class="card"><h3>4. Guru Ram Das Ji</h3><p>Fourth Sikh Guru</p></div>
-    <div class="card"><h3>5. Guru Arjan Dev Ji</h3><p>Fifth Sikh Guru</p></div>
-    <div class="card"><h3>6. Guru Hargobind Sahib Ji</h3><p>Sixth Sikh Guru</p></div>
-    <div class="card"><h3>7. Guru Har Rai Ji</h3><p>Seventh Sikh Guru</p></div>
-    <div class="card"><h3>8. Guru Har Krishan Ji</h3><p>Eighth Sikh Guru</p></div>
-    <div class="card"><h3>9. Guru Tegh Bahadur Ji</h3><p>Ninth Sikh Guru</p></div>
-    <div class="card"><h3>10. Guru Gobind Singh Ji</h3><p>Tenth Sikh Guru</p></div>
+<!-- GALLERY -->
+<section id="gallery">
+ <h1 class="heading">SIKH HERITAGE GALLERY</h1>
+ <p class="subheading">Sacred places and beautiful Sikh heritage.</p>
+
+ <div class="grid">
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/harmandir-sahib-night-reflection.jpg" alt="Sri Harmandir Sahib at night">
+   <h3>Sri Harmandir Sahib</h3>
   </div>
-  <div class="card" style="margin-top:20px">
-    <h3>Sri Guru Granth Sahib Ji</h3>
-    <p>The eternal Guru of the Sikh Panth.</p>
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/akal-takht-sahib-amritsar.jpg" alt="Akal Takht Sahib">
+   <h3>Sri Akal Takht Sahib</h3>
   </div>
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/takht-keshgarh-sahib-evening.jpg" alt="Takht Sri Kesgarh Sahib">
+   <h3>Takht Sri Kesgarh Sahib</h3>
+  </div>
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/takht-patna-sahib.jpg" alt="Takht Patna Sahib">
+   <h3>Takht Sri Patna Sahib</h3>
+  </div>
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/takht-hazur-sahib-nanded.jpg" alt="Takht Hazur Sahib">
+   <h3>Takht Sri Hazur Sahib</h3>
+  </div>
+  <div class="gallery-card">
+   <img loading="lazy" src="https://harjyo.com/static/gallery/hd/takht-damdama-sahib-talwandi-sabo.jpg" alt="Takht Damdama Sahib">
+   <h3>Takht Sri Damdama Sahib</h3>
+  </div>
+ </div>
 </section>
 
-<section class="page" id="gallery">
-  <h2>SIKH HERITAGE GALLERY</h2>
-  <div class="card-grid">
-    <div class="card"><h3>Sri Harmandir Sahib</h3><p>Amritsar, Punjab</p></div>
-    <div class="card"><h3>Akal Takht Sahib</h3><p>Amritsar, Punjab</p></div>
-    <div class="card"><h3>Sri Kesgarh Sahib</h3><p>Anandpur Sahib</p></div>
-    <div class="card"><h3>Sri Damdama Sahib</h3><p>Talwandi Sabo</p></div>
-    <div class="card"><h3>Sri Patna Sahib</h3><p>Patna, Bihar</p></div>
-    <div class="card"><h3>Sri Hazur Sahib</h3><p>Nanded, Maharashtra</p></div>
-  </div>
-  <p class="notice" style="text-align:center;margin-top:20px">
-    Sikh history and heritage photo gallery.
-  </p>
+<!-- YOUTUBE -->
+<section id="youtube">
+ <h1 class="heading">IKONKAR MEDIA YOUTUBE</h1>
+ <p class="subheading">Subscribe and stay connected with Gurbani Kirtan and Sikh programmes.</p>
+
+ <div class="youtube-card">
+  <div class="youtube-icon">▶</div>
+  <h2>IKONKAR MEDIA</h2>
+  <p>Gurbani Kirtan • Live Programmes • Sikh History</p>
+  <a class="gold-btn" href="https://www.youtube.com/@Ikonkarmedia1" target="_blank">
+   SUBSCRIBE ON YOUTUBE
+  </a>
+  <br><br>
+  <a href="https://www.youtube.com/@Ikonkarmedia1" target="_blank" style="color:#e8bd55">
+   youtube.com/@Ikonkarmedia1
+  </a>
+ </div>
 </section>
-
-<section class="page" id="path">
-  <h2>FIVE NITNEM BANIAN</h2>
-  <p style="text-align:center">
-    ਨਿਤਨੇਮ ਸਾਹਿਬਾਨ — Daily Sikh prayers
-  </p>
-
-  <div class="card-grid">
-    <div class="card path-card">
-      <h3>1. Japji Sahib</h3>
-      <p>ਜਪੁਜੀ ਸਾਹਿਬ</p>
-      <p>Guru Nanak Dev Ji</p>
-      <button class="gold-button" onclick="toggleBani('japji')">OPEN PATH</button>
-      <div class="bani-text" id="japji">
-Complete Japji Sahib Gurmukhi text is to be inserted from its original source PDF.
-      </div>
-    </div>
-
-    <div class="card path-card">
-      <h3>2. Jaap Sahib</h3>
-      <p>ਜਾਪੁ ਸਾਹਿਬ</p>
-      <p>Guru Gobind Singh Ji</p>
-      <button class="gold-button" onclick="toggleBani('jaap')">OPEN PATH</button>
-      <div class="bani-text" id="jaap">
-Complete Jaap Sahib Gurmukhi text is to be inserted from its original source PDF.
-      </div>
-    </div>
-
-    <div class="card path-card">
-      <h3>3. Tav-Prasad Savaiye</h3>
-      <p>ਤ੍ਵਪ੍ਰਸਾਦਿ ਸਵੱਯੇ</p>
-      <p>Guru Gobind Singh Ji</p>
-      <button class="gold-button" onclick="toggleBani('tav')">OPEN PATH</button>
-      <div class="bani-text" id="tav">
-Complete Tav-Prasad Savaiye Gurmukhi text is to be inserted from your uploaded PDF.
-      </div>
-    </div>
-
-    <div class="card path-card">
-      <h3>4. Benti Chaupai Sahib</h3>
-      <p>ਬੇਨਤੀ ਚੌਪਈ ਸਾਹਿਬ</p>
-      <p>Guru Gobind Singh Ji</p>
-      <button class="gold-button" onclick="toggleBani('chaupai')">OPEN PATH</button>
-      <div class="bani-text" id="chaupai">
-Complete Benti Chaupai Sahib Gurmukhi text is to be inserted from its original source PDF.
-      </div>
-    </div>
-
-    <div class="card path-card">
-      <h3>5. Anand Sahib</h3>
-      <p>ਅਨੰਦੁ ਸਾਹਿਬ</p>
-      <p>Guru Amar Das Ji</p>
-      <button class="gold-button" onclick="toggleBani('anand')">OPEN PATH</button>
-      <div class="bani-text" id="anand">
-Complete Anand Sahib Gurmukhi text is to be inserted from your uploaded PDF.
-      </div>
-    </div>
-  </div>
-
-  <p class="notice" style="text-align:center;margin-top:20px">
-    Important: These five sections are ready for the complete Gurbani text.
-    The placeholder messages are not the actual Path.
-  </p>
-</section>
-
-<section class="page" id="youtube">
-  <h2>OUR YOUTUBE CHANNEL</h2>
-  <div class="card">
-    <h3>IKONKAR MEDIA</h3>
-    <p>Watch Gurbani Kirtan, Sikh history, live programmes and spiritual videos.</p>
-    <a href="https://www.youtube.com/@Ikonkarmedia1" target="_blank">
-      <button class="gold-button">VISIT YOUTUBE CHANNEL</button>
-    </a>
-    <p>@Ikonkarmedia1</p>
-  </div>
-</section>
-</main>
 
 <footer>
-  <div>ੴ IKONKAR MEDIA</div>
-  <div>Gurbani Kirtan • Sikh History • Sikhism</div>
-  <div>
-    <a href="https://www.youtube.com/@Ikonkarmedia1" target="_blank">
-      YouTube: @Ikonkarmedia1
-    </a>
-  </div>
-  <div>All Rights Reserved by Ik Onkar Media</div>
-  <div>fames of ikonkarmedia .inc</div>
+ <strong>ੴ IKONKAR MEDIA</strong><br>
+ Gurbani Kirtan | Sikh Heritage | Sikh History<br>
+ All Rights Reserved by Ikonkar Media<br>
+ <small>Guru portrait and heritage gallery image credits: <a href="https://harjyo.com/gallery" target="_blank" style="color:#e8bd55">Harjyo Sikh Heritage Gallery</a></small>
 </footer>
 
 <script>
-function showPage(id){
-  document.querySelectorAll('.page').forEach(page=>{
-    page.classList.remove('active');
-  });
-  document.getElementById(id).classList.add('active');
-  document.getElementById('hero').style.display =
-    id === 'home' ? 'flex' : 'none';
-  window.scrollTo({top:0,behavior:'smooth'});
-}
-function toggleBani(id){
-  const section=document.getElementById(id);
-  section.style.display =
-    section.style.display === 'block' ? 'none' : 'block';
+function showPage(page,button) {
+ document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+ document.getElementById(page).classList.add("active");
+ document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
+ if(button) button.classList.add("active");
+ window.scrollTo({top:0,behavior:"smooth"});
 }
 </script>
+
 </body>
 </html>
